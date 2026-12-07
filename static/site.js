@@ -20,7 +20,7 @@
       var status = document.getElementById('form-status');
       if (status) {
         status.hidden = false;
-        status.textContent = 'Preview only: this form is not connected yet. Once the site is live, requests will go straight to our customer care inbox. For now, please call 908-222-7111 or email innovativedisposablecsrcare@gmail.com.';
+        status.textContent = 'Preview only: this form is not connected yet. Once the site is live, requests will go straight to our customer care inbox. For now, please call 908-222-7111 or email contact@innovativedisposables.com.';
         status.scrollIntoView({ block: 'nearest' });
       }
     });
